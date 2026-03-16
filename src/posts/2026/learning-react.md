@@ -27,3 +27,6 @@ experimenting with styling, and maybe adding a few more pages.
 If you are also learning React, my advice is simple: build something tiny,
 finish it, and put it somewhere you can see it live.
 
+Disclaimer: This is a placeholder blog. I am not learning React. I am learning Golang.
+
+![Cute Golang gopher illustration](./images/golang-cute-01.gif)

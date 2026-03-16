@@ -8,6 +8,7 @@ import react from "@vitejs/plugin-react-swc";
 // });
 
 export default defineConfig({
+  base: "/my-blog/", // The repository name in GitHub
   plugins: [react()],
 });
 
